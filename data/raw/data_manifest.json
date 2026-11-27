@@ -1,0 +1,70 @@
+{
+  "seed": 32,
+  "scenario": "Sutlej Store \u2014 fictional general store, Multan (SAMPLE)",
+  "story": {
+    "slow_start": "January\u2013February are the year's weakest months",
+    "dip": "June (monsoon + courier disruption) and July (Electronics stockout)",
+    "recovery_driver": "Online channel + Home & Kitchen, from August",
+    "counter_intuitive": "Electronics is the biggest revenue category but the lowest-margin one"
+  },
+  "plan": {
+    "2026-01": {
+      "planned_revenue_pkr": 430000,
+      "demand_multiplier": 0.97
+    },
+    "2026-02": {
+      "planned_revenue_pkr": 470000,
+      "demand_multiplier": 0.97
+    },
+    "2026-03": {
+      "planned_revenue_pkr": 580000,
+      "demand_multiplier": 1.02
+    },
+    "2026-04": {
+      "planned_revenue_pkr": 630000,
+      "demand_multiplier": 1.02
+    },
+    "2026-05": {
+      "planned_revenue_pkr": 680000,
+      "demand_multiplier": 1.02
+    },
+    "2026-06": {
+      "planned_revenue_pkr": 660000,
+      "demand_multiplier": 0.65
+    },
+    "2026-07": {
+      "planned_revenue_pkr": 670000,
+      "demand_multiplier": 0.7
+    },
+    "2026-08": {
+      "planned_revenue_pkr": 660000,
+      "demand_multiplier": 1.0
+    },
+    "2026-09": {
+      "planned_revenue_pkr": 710000,
+      "demand_multiplier": 1.02
+    },
+    "2026-10": {
+      "planned_revenue_pkr": 750000,
+      "demand_multiplier": 1.03
+    },
+    "2026-11": {
+      "planned_revenue_pkr": 830000,
+      "demand_multiplier": 1.03
+    },
+    "2026-12": {
+      "planned_revenue_pkr": 880000,
+      "demand_multiplier": 1.02
+    }
+  },
+  "target_stretch": 1.03,
+  "totals": {
+    "sale_lines": 655,
+    "orders": 387,
+    "customers_seen": 117,
+    "gross_sales_pkr": 8276689,
+    "returns_pkr": 446911,
+    "net_revenue_pkr": 7829778,
+    "returned_lines": 25
+  }
+}

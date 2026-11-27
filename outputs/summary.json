@@ -1,0 +1,933 @@
+{
+  "project": "P32 \u2014 Data Visualisation Storytelling Pack",
+  "client_sample": "Sutlej Store \u2014 fictional general store, Multan (SAMPLE data)",
+  "period": "January\u2013December 2026",
+  "generated_from": "data/processed/sutlej.db (seed 32, deterministic)",
+  "annual": {
+    "net_revenue_pkr": 7829778.0,
+    "gross_sales_pkr": 8276689.0,
+    "returns_pkr": 446911.0,
+    "returns_rate_pct": 5.4,
+    "gross_profit_pkr": 1801748.67,
+    "gross_margin_pct": 23.01,
+    "orders": 387,
+    "avg_order_value_pkr": 20231.98,
+    "new_customers": 117,
+    "sale_lines": 655,
+    "returned_lines": 25
+  },
+  "best_month": {
+    "month": "2026-12",
+    "name": "December 2026",
+    "net_revenue_pkr": 906305.0,
+    "gross_margin_pct": 22.21,
+    "orders": 35
+  },
+  "worst_month": {
+    "month": "2026-01",
+    "name": "January 2026",
+    "net_revenue_pkr": 430991.0,
+    "gross_margin_pct": 24.12,
+    "orders": 29
+  },
+  "worst_margin_month": {
+    "month": "2026-07",
+    "name": "July 2026",
+    "gross_margin_pct": 20.51
+  },
+  "dip": {
+    "month": "2026-06",
+    "name": "June 2026",
+    "revenue_mom_pct": -32.32,
+    "net_revenue_pkr": 478741.0,
+    "prev_month_revenue_pkr": 707366.0,
+    "online_sessions": 444,
+    "online_conversion_pct": 1.8,
+    "online_conversion_may_pct": 4.09
+  },
+  "july": {
+    "month": "2026-07",
+    "orders": 13,
+    "net_revenue_pkr": 476107.0
+  },
+  "recovery_driver": {
+    "channel": "Online",
+    "h1_revenue_pkr": 736707.0,
+    "h2_revenue_pkr": 2109489.0,
+    "growth_pkr": 1372782.0,
+    "growth_pct": 186.3,
+    "h1_share_pct": 22.2,
+    "h2_share_pct": 46.76,
+    "category": "Electronics",
+    "category_growth_pkr": 554837.0,
+    "home_kitchen_growth_pkr": 534492.0,
+    "home_kitchen_growth_pct": 96.4
+  },
+  "halves": {
+    "H1": {
+      "revenue_pkr": 3318921.0,
+      "orders": 170,
+      "channels": [
+        {
+          "channel": "Store",
+          "orders": 105,
+          "net_revenue_pkr": 2105654.0,
+          "share_pct": 63.44,
+          "sessions": 250,
+          "conversion_pct": 42.0
+        },
+        {
+          "channel": "Online",
+          "orders": 44,
+          "net_revenue_pkr": 736707.0,
+          "share_pct": 22.2,
+          "sessions": 1359,
+          "conversion_pct": 3.24
+        },
+        {
+          "channel": "WhatsApp",
+          "orders": 21,
+          "net_revenue_pkr": 476560.0,
+          "share_pct": 14.36,
+          "sessions": 117,
+          "conversion_pct": 17.95
+        }
+      ],
+      "categories": [
+        {
+          "category": "Electronics",
+          "net_revenue_pkr": 2010567.0,
+          "gross_profit_pkr": 361498.86
+        },
+        {
+          "category": "Home & Kitchen",
+          "net_revenue_pkr": 554650.0,
+          "gross_profit_pkr": 166535.34
+        },
+        {
+          "category": "Groceries",
+          "net_revenue_pkr": 341832.0,
+          "gross_profit_pkr": 75846.34
+        },
+        {
+          "category": "Clothing",
+          "net_revenue_pkr": 257512.0,
+          "gross_profit_pkr": 97725.05
+        },
+        {
+          "category": "Beauty & Care",
+          "net_revenue_pkr": 154360.0,
+          "gross_profit_pkr": 49224.54
+        }
+      ]
+    },
+    "H2": {
+      "revenue_pkr": 4510857.0,
+      "orders": 217,
+      "channels": [
+        {
+          "channel": "Online",
+          "orders": 90,
+          "net_revenue_pkr": 2109489.0,
+          "share_pct": 46.76,
+          "sessions": 1995,
+          "conversion_pct": 4.51
+        },
+        {
+          "channel": "Store",
+          "orders": 99,
+          "net_revenue_pkr": 1788865.0,
+          "share_pct": 39.66,
+          "sessions": 236,
+          "conversion_pct": 41.95
+        },
+        {
+          "channel": "WhatsApp",
+          "orders": 28,
+          "net_revenue_pkr": 612503.0,
+          "share_pct": 13.58,
+          "sessions": 155,
+          "conversion_pct": 18.06
+        }
+      ],
+      "categories": [
+        {
+          "category": "Electronics",
+          "net_revenue_pkr": 2565404.0,
+          "gross_profit_pkr": 464714.89
+        },
+        {
+          "category": "Home & Kitchen",
+          "net_revenue_pkr": 1089142.0,
+          "gross_profit_pkr": 325339.64
+        },
+        {
+          "category": "Clothing",
+          "net_revenue_pkr": 346515.0,
+          "gross_profit_pkr": 131484.26
+        },
+        {
+          "category": "Groceries",
+          "net_revenue_pkr": 338028.0,
+          "gross_profit_pkr": 74414.79
+        },
+        {
+          "category": "Beauty & Care",
+          "net_revenue_pkr": 171768.0,
+          "gross_profit_pkr": 54964.96
+        }
+      ]
+    }
+  },
+  "counter_intuitive": {
+    "top_revenue_category": "Electronics",
+    "top_revenue_share_pct": 58.44,
+    "top_revenue_margin_pct": 18.06,
+    "top_revenue_pkr": 4575971.0,
+    "top_margin_category": "Clothing",
+    "top_margin_margin_pct": 37.95,
+    "top_margin_share_pct": 7.71,
+    "top_margin_pkr": 604027.0
+  },
+  "category_mix_annual": [
+    {
+      "category": "Electronics",
+      "sale_lines": 102,
+      "net_revenue_pkr": 4575971.0,
+      "share_pct": 58.44,
+      "gross_profit_pkr": 826213.75,
+      "margin_pct": 18.06
+    },
+    {
+      "category": "Home & Kitchen",
+      "sale_lines": 146,
+      "net_revenue_pkr": 1643792.0,
+      "share_pct": 20.99,
+      "gross_profit_pkr": 491874.98,
+      "margin_pct": 29.92
+    },
+    {
+      "category": "Groceries",
+      "sale_lines": 195,
+      "net_revenue_pkr": 679860.0,
+      "share_pct": 8.68,
+      "gross_profit_pkr": 150261.13,
+      "margin_pct": 22.1
+    },
+    {
+      "category": "Clothing",
+      "sale_lines": 125,
+      "net_revenue_pkr": 604027.0,
+      "share_pct": 7.71,
+      "gross_profit_pkr": 229209.31,
+      "margin_pct": 37.95
+    },
+    {
+      "category": "Beauty & Care",
+      "sale_lines": 87,
+      "net_revenue_pkr": 326128.0,
+      "share_pct": 4.17,
+      "gross_profit_pkr": 104189.5,
+      "margin_pct": 31.95
+    }
+  ],
+  "top5_products": {
+    "H1": [
+      {
+        "product_name": "Refrigerator",
+        "category": "Electronics",
+        "net_revenue_pkr": 617395.0,
+        "sale_lines": 8
+      },
+      {
+        "product_name": "Smartphone 5G",
+        "category": "Electronics",
+        "net_revenue_pkr": 487211.0,
+        "sale_lines": 10
+      },
+      {
+        "product_name": "Washing Machine",
+        "category": "Electronics",
+        "net_revenue_pkr": 436550.0,
+        "sale_lines": 9
+      },
+      {
+        "product_name": "LED TV 43in",
+        "category": "Electronics",
+        "net_revenue_pkr": 326936.0,
+        "sale_lines": 7
+      },
+      {
+        "product_name": "Dinner Set 32pc",
+        "category": "Home & Kitchen",
+        "net_revenue_pkr": 203064.0,
+        "sale_lines": 11
+      }
+    ],
+    "H2": [
+      {
+        "product_name": "Refrigerator",
+        "category": "Electronics",
+        "net_revenue_pkr": 1045006.0,
+        "sale_lines": 14
+      },
+      {
+        "product_name": "Smartphone 5G",
+        "category": "Electronics",
+        "net_revenue_pkr": 631825.0,
+        "sale_lines": 14
+      },
+      {
+        "product_name": "Washing Machine",
+        "category": "Electronics",
+        "net_revenue_pkr": 518255.0,
+        "sale_lines": 12
+      },
+      {
+        "product_name": "Dinner Set 32pc",
+        "category": "Home & Kitchen",
+        "net_revenue_pkr": 353180.0,
+        "sale_lines": 21
+      },
+      {
+        "product_name": "Pressure Cooker",
+        "category": "Home & Kitchen",
+        "net_revenue_pkr": 249102.0,
+        "sale_lines": 24
+      }
+    ]
+  },
+  "monthly": [
+    {
+      "month": "2026-01",
+      "orders": 29,
+      "net_revenue_pkr": 430991.0,
+      "gross_sales_pkr": 494491.0,
+      "returns_pkr": 63500.0,
+      "gross_profit_pkr": 103937.2,
+      "gross_margin_pct": 24.12,
+      "returns_rate_pct": 12.84,
+      "avg_order_value_pkr": 14861.76,
+      "new_customers": 9,
+      "repeat_customers": 0,
+      "repeat_rate_pct": 0.0,
+      "revenue_target_pkr": 442900.0,
+      "revenue_variance_pct": -2.69,
+      "revenue_rag": "AMBER",
+      "revenue_mom_pct": null,
+      "revenue_yoy_pct": 10.88
+    },
+    {
+      "month": "2026-02",
+      "orders": 27,
+      "net_revenue_pkr": 461995.0,
+      "gross_sales_pkr": 472406.0,
+      "returns_pkr": 10411.0,
+      "gross_profit_pkr": 111193.0,
+      "gross_margin_pct": 24.07,
+      "returns_rate_pct": 2.2,
+      "avg_order_value_pkr": 17110.93,
+      "new_customers": 7,
+      "repeat_customers": 9,
+      "repeat_rate_pct": 56.25,
+      "revenue_target_pkr": 484100.0,
+      "revenue_variance_pct": -4.57,
+      "revenue_rag": "AMBER",
+      "revenue_mom_pct": 7.19,
+      "revenue_yoy_pct": 9.5
+    },
+    {
+      "month": "2026-03",
+      "orders": 23,
+      "net_revenue_pkr": 596445.0,
+      "gross_sales_pkr": 607359.0,
+      "returns_pkr": 10914.0,
+      "gross_profit_pkr": 130413.3,
+      "gross_margin_pct": 21.87,
+      "returns_rate_pct": 1.8,
+      "avg_order_value_pkr": 25932.39,
+      "new_customers": 2,
+      "repeat_customers": 11,
+      "repeat_rate_pct": 84.62,
+      "revenue_target_pkr": 597400.0,
+      "revenue_variance_pct": -0.16,
+      "revenue_rag": "AMBER",
+      "revenue_mom_pct": 29.1,
+      "revenue_yoy_pct": 16.75
+    },
+    {
+      "month": "2026-04",
+      "orders": 25,
+      "net_revenue_pkr": 643383.0,
+      "gross_sales_pkr": 647310.0,
+      "returns_pkr": 3927.0,
+      "gross_profit_pkr": 138415.22,
+      "gross_margin_pct": 21.51,
+      "returns_rate_pct": 0.61,
+      "avg_order_value_pkr": 25735.32,
+      "new_customers": 8,
+      "repeat_customers": 11,
+      "repeat_rate_pct": 57.89,
+      "revenue_target_pkr": 648900.0,
+      "revenue_variance_pct": -0.85,
+      "revenue_rag": "AMBER",
+      "revenue_mom_pct": 7.87,
+      "revenue_yoy_pct": 17.11
+    },
+    {
+      "month": "2026-05",
+      "orders": 39,
+      "net_revenue_pkr": 707366.0,
+      "gross_sales_pkr": 707366.0,
+      "returns_pkr": 0.0,
+      "gross_profit_pkr": 158742.39,
+      "gross_margin_pct": 22.44,
+      "returns_rate_pct": 0.0,
+      "avg_order_value_pkr": 18137.59,
+      "new_customers": 11,
+      "repeat_customers": 13,
+      "repeat_rate_pct": 54.17,
+      "revenue_target_pkr": 700400.0,
+      "revenue_variance_pct": 0.99,
+      "revenue_rag": "GREEN",
+      "revenue_mom_pct": 9.94,
+      "revenue_yoy_pct": 20.52
+    },
+    {
+      "month": "2026-06",
+      "orders": 27,
+      "net_revenue_pkr": 478741.0,
+      "gross_sales_pkr": 490017.0,
+      "returns_pkr": 11276.0,
+      "gross_profit_pkr": 108129.02,
+      "gross_margin_pct": 22.59,
+      "returns_rate_pct": 2.3,
+      "avg_order_value_pkr": 17731.15,
+      "new_customers": 8,
+      "repeat_customers": 13,
+      "repeat_rate_pct": 61.9,
+      "revenue_target_pkr": 679800.0,
+      "revenue_variance_pct": -29.58,
+      "revenue_rag": "RED",
+      "revenue_mom_pct": -32.32,
+      "revenue_yoy_pct": -18.6
+    },
+    {
+      "month": "2026-07",
+      "orders": 13,
+      "net_revenue_pkr": 476107.0,
+      "gross_sales_pkr": 476107.0,
+      "returns_pkr": 0.0,
+      "gross_profit_pkr": 97646.61,
+      "gross_margin_pct": 20.51,
+      "returns_rate_pct": 0.0,
+      "avg_order_value_pkr": 36623.62,
+      "new_customers": 6,
+      "repeat_customers": 7,
+      "repeat_rate_pct": 53.85,
+      "revenue_target_pkr": 690100.0,
+      "revenue_variance_pct": -31.01,
+      "revenue_rag": "RED",
+      "revenue_mom_pct": -0.55,
+      "revenue_yoy_pct": -12.98
+    },
+    {
+      "month": "2026-08",
+      "orders": 39,
+      "net_revenue_pkr": 692371.0,
+      "gross_sales_pkr": 701419.0,
+      "returns_pkr": 9048.0,
+      "gross_profit_pkr": 169239.04,
+      "gross_margin_pct": 24.44,
+      "returns_rate_pct": 1.29,
+      "avg_order_value_pkr": 17753.1,
+      "new_customers": 6,
+      "repeat_customers": 25,
+      "repeat_rate_pct": 80.65,
+      "revenue_target_pkr": 679800.0,
+      "revenue_variance_pct": 1.85,
+      "revenue_rag": "GREEN",
+      "revenue_mom_pct": 45.42,
+      "revenue_yoy_pct": 26.17
+    },
+    {
+      "month": "2026-09",
+      "orders": 40,
+      "net_revenue_pkr": 794111.0,
+      "gross_sales_pkr": 806986.0,
+      "returns_pkr": 12875.0,
+      "gross_profit_pkr": 189873.56,
+      "gross_margin_pct": 23.91,
+      "returns_rate_pct": 1.6,
+      "avg_order_value_pkr": 19852.78,
+      "new_customers": 13,
+      "repeat_customers": 22,
+      "repeat_rate_pct": 62.86,
+      "revenue_target_pkr": 731300.0,
+      "revenue_variance_pct": 8.59,
+      "revenue_rag": "GREEN",
+      "revenue_mom_pct": 14.69,
+      "revenue_yoy_pct": 25.73
+    },
+    {
+      "month": "2026-10",
+      "orders": 38,
+      "net_revenue_pkr": 779255.0,
+      "gross_sales_pkr": 833059.0,
+      "returns_pkr": 53804.0,
+      "gross_profit_pkr": 180611.73,
+      "gross_margin_pct": 23.18,
+      "returns_rate_pct": 6.46,
+      "avg_order_value_pkr": 20506.71,
+      "new_customers": 14,
+      "repeat_customers": 20,
+      "repeat_rate_pct": 58.82,
+      "revenue_target_pkr": 772500.0,
+      "revenue_variance_pct": 0.87,
+      "revenue_rag": "GREEN",
+      "revenue_mom_pct": -1.87,
+      "revenue_yoy_pct": 17.47
+    },
+    {
+      "month": "2026-11",
+      "orders": 52,
+      "net_revenue_pkr": 862708.0,
+      "gross_sales_pkr": 888923.0,
+      "returns_pkr": 26215.0,
+      "gross_profit_pkr": 212215.37,
+      "gross_margin_pct": 24.6,
+      "returns_rate_pct": 2.95,
+      "avg_order_value_pkr": 16590.54,
+      "new_customers": 21,
+      "repeat_customers": 22,
+      "repeat_rate_pct": 51.16,
+      "revenue_target_pkr": 854900.0,
+      "revenue_variance_pct": 0.91,
+      "revenue_rag": "GREEN",
+      "revenue_mom_pct": 10.71,
+      "revenue_yoy_pct": 16.39
+    },
+    {
+      "month": "2026-12",
+      "orders": 35,
+      "net_revenue_pkr": 906305.0,
+      "gross_sales_pkr": 1151246.0,
+      "returns_pkr": 244941.0,
+      "gross_profit_pkr": 201332.23,
+      "gross_margin_pct": 22.21,
+      "returns_rate_pct": 21.28,
+      "avg_order_value_pkr": 25894.43,
+      "new_customers": 12,
+      "repeat_customers": 19,
+      "repeat_rate_pct": 61.29,
+      "revenue_target_pkr": 906400.0,
+      "revenue_variance_pct": -0.01,
+      "revenue_rag": "AMBER",
+      "revenue_mom_pct": 5.05,
+      "revenue_yoy_pct": 15.09
+    }
+  ],
+  "channels_monthly": [
+    {
+      "month": "2026-01",
+      "channel": "Store",
+      "orders": 18,
+      "sale_lines": 31,
+      "net_revenue_pkr": 279916.0,
+      "share_pct": 64.95,
+      "sessions": 43,
+      "conversion_pct": 41.86
+    },
+    {
+      "month": "2026-01",
+      "channel": "Online",
+      "orders": 9,
+      "sale_lines": 17,
+      "net_revenue_pkr": 125362.0,
+      "share_pct": 29.09,
+      "sessions": 237,
+      "conversion_pct": 3.8
+    },
+    {
+      "month": "2026-01",
+      "channel": "WhatsApp",
+      "orders": 2,
+      "sale_lines": 4,
+      "net_revenue_pkr": 25713.0,
+      "share_pct": 5.97,
+      "sessions": 11,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-02",
+      "channel": "Store",
+      "orders": 17,
+      "sale_lines": 35,
+      "net_revenue_pkr": 327185.0,
+      "share_pct": 70.82,
+      "sessions": 40,
+      "conversion_pct": 42.5
+    },
+    {
+      "month": "2026-02",
+      "channel": "WhatsApp",
+      "orders": 4,
+      "sale_lines": 8,
+      "net_revenue_pkr": 81207.0,
+      "share_pct": 17.58,
+      "sessions": 22,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-02",
+      "channel": "Online",
+      "orders": 6,
+      "sale_lines": 7,
+      "net_revenue_pkr": 53603.0,
+      "share_pct": 11.6,
+      "sessions": 158,
+      "conversion_pct": 3.8
+    },
+    {
+      "month": "2026-03",
+      "channel": "Store",
+      "orders": 14,
+      "sale_lines": 24,
+      "net_revenue_pkr": 268069.0,
+      "share_pct": 44.94,
+      "sessions": 33,
+      "conversion_pct": 42.42
+    },
+    {
+      "month": "2026-03",
+      "channel": "Online",
+      "orders": 5,
+      "sale_lines": 9,
+      "net_revenue_pkr": 231622.0,
+      "share_pct": 38.83,
+      "sessions": 125,
+      "conversion_pct": 4.0
+    },
+    {
+      "month": "2026-03",
+      "channel": "WhatsApp",
+      "orders": 4,
+      "sale_lines": 6,
+      "net_revenue_pkr": 96754.0,
+      "share_pct": 16.22,
+      "sessions": 22,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-04",
+      "channel": "Store",
+      "orders": 13,
+      "sale_lines": 23,
+      "net_revenue_pkr": 355666.0,
+      "share_pct": 55.28,
+      "sessions": 31,
+      "conversion_pct": 41.94
+    },
+    {
+      "month": "2026-04",
+      "channel": "WhatsApp",
+      "orders": 5,
+      "sale_lines": 7,
+      "net_revenue_pkr": 208284.0,
+      "share_pct": 32.37,
+      "sessions": 28,
+      "conversion_pct": 17.86
+    },
+    {
+      "month": "2026-04",
+      "channel": "Online",
+      "orders": 7,
+      "sale_lines": 11,
+      "net_revenue_pkr": 79433.0,
+      "share_pct": 12.35,
+      "sessions": 175,
+      "conversion_pct": 4.0
+    },
+    {
+      "month": "2026-05",
+      "channel": "Store",
+      "orders": 25,
+      "sale_lines": 38,
+      "net_revenue_pkr": 514944.0,
+      "share_pct": 72.8,
+      "sessions": 60,
+      "conversion_pct": 41.67
+    },
+    {
+      "month": "2026-05",
+      "channel": "Online",
+      "orders": 9,
+      "sale_lines": 15,
+      "net_revenue_pkr": 130346.0,
+      "share_pct": 18.43,
+      "sessions": 220,
+      "conversion_pct": 4.09
+    },
+    {
+      "month": "2026-05",
+      "channel": "WhatsApp",
+      "orders": 5,
+      "sale_lines": 8,
+      "net_revenue_pkr": 62076.0,
+      "share_pct": 8.78,
+      "sessions": 28,
+      "conversion_pct": 17.86
+    },
+    {
+      "month": "2026-06",
+      "channel": "Store",
+      "orders": 18,
+      "sale_lines": 29,
+      "net_revenue_pkr": 359874.0,
+      "share_pct": 75.17,
+      "sessions": 43,
+      "conversion_pct": 41.86
+    },
+    {
+      "month": "2026-06",
+      "channel": "Online",
+      "orders": 8,
+      "sale_lines": 15,
+      "net_revenue_pkr": 116341.0,
+      "share_pct": 24.3,
+      "sessions": 444,
+      "conversion_pct": 1.8
+    },
+    {
+      "month": "2026-06",
+      "channel": "WhatsApp",
+      "orders": 1,
+      "sale_lines": 1,
+      "net_revenue_pkr": 2526.0,
+      "share_pct": 0.53,
+      "sessions": 6,
+      "conversion_pct": 16.67
+    },
+    {
+      "month": "2026-07",
+      "channel": "Online",
+      "orders": 5,
+      "sale_lines": 11,
+      "net_revenue_pkr": 193245.0,
+      "share_pct": 40.59,
+      "sessions": 200,
+      "conversion_pct": 2.5
+    },
+    {
+      "month": "2026-07",
+      "channel": "WhatsApp",
+      "orders": 2,
+      "sale_lines": 5,
+      "net_revenue_pkr": 157710.0,
+      "share_pct": 33.12,
+      "sessions": 11,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-07",
+      "channel": "Store",
+      "orders": 6,
+      "sale_lines": 8,
+      "net_revenue_pkr": 125152.0,
+      "share_pct": 26.29,
+      "sessions": 14,
+      "conversion_pct": 42.86
+    },
+    {
+      "month": "2026-08",
+      "channel": "Online",
+      "orders": 16,
+      "sale_lines": 28,
+      "net_revenue_pkr": 385018.0,
+      "share_pct": 55.61,
+      "sessions": 400,
+      "conversion_pct": 4.0
+    },
+    {
+      "month": "2026-08",
+      "channel": "Store",
+      "orders": 19,
+      "sale_lines": 31,
+      "net_revenue_pkr": 249921.0,
+      "share_pct": 36.1,
+      "sessions": 45,
+      "conversion_pct": 42.22
+    },
+    {
+      "month": "2026-08",
+      "channel": "WhatsApp",
+      "orders": 4,
+      "sale_lines": 5,
+      "net_revenue_pkr": 57432.0,
+      "share_pct": 8.29,
+      "sessions": 22,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-09",
+      "channel": "Store",
+      "orders": 20,
+      "sale_lines": 35,
+      "net_revenue_pkr": 367695.0,
+      "share_pct": 46.3,
+      "sessions": 48,
+      "conversion_pct": 41.67
+    },
+    {
+      "month": "2026-09",
+      "channel": "Online",
+      "orders": 14,
+      "sale_lines": 24,
+      "net_revenue_pkr": 315082.0,
+      "share_pct": 39.68,
+      "sessions": 311,
+      "conversion_pct": 4.5
+    },
+    {
+      "month": "2026-09",
+      "channel": "WhatsApp",
+      "orders": 6,
+      "sale_lines": 9,
+      "net_revenue_pkr": 111334.0,
+      "share_pct": 14.02,
+      "sessions": 33,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-10",
+      "channel": "Online",
+      "orders": 16,
+      "sale_lines": 29,
+      "net_revenue_pkr": 350627.0,
+      "share_pct": 45.0,
+      "sessions": 320,
+      "conversion_pct": 5.0
+    },
+    {
+      "month": "2026-10",
+      "channel": "Store",
+      "orders": 17,
+      "sale_lines": 25,
+      "net_revenue_pkr": 306321.0,
+      "share_pct": 39.31,
+      "sessions": 40,
+      "conversion_pct": 42.5
+    },
+    {
+      "month": "2026-10",
+      "channel": "WhatsApp",
+      "orders": 5,
+      "sale_lines": 9,
+      "net_revenue_pkr": 122307.0,
+      "share_pct": 15.7,
+      "sessions": 28,
+      "conversion_pct": 17.86
+    },
+    {
+      "month": "2026-11",
+      "channel": "Online",
+      "orders": 21,
+      "sale_lines": 35,
+      "net_revenue_pkr": 423824.0,
+      "share_pct": 49.13,
+      "sessions": 404,
+      "conversion_pct": 5.2
+    },
+    {
+      "month": "2026-11",
+      "channel": "Store",
+      "orders": 25,
+      "sale_lines": 44,
+      "net_revenue_pkr": 350255.0,
+      "share_pct": 40.6,
+      "sessions": 60,
+      "conversion_pct": 41.67
+    },
+    {
+      "month": "2026-11",
+      "channel": "WhatsApp",
+      "orders": 6,
+      "sale_lines": 8,
+      "net_revenue_pkr": 88629.0,
+      "share_pct": 10.27,
+      "sessions": 33,
+      "conversion_pct": 18.18
+    },
+    {
+      "month": "2026-12",
+      "channel": "Online",
+      "orders": 18,
+      "sale_lines": 33,
+      "net_revenue_pkr": 441693.0,
+      "share_pct": 48.74,
+      "sessions": 360,
+      "conversion_pct": 5.0
+    },
+    {
+      "month": "2026-12",
+      "channel": "Store",
+      "orders": 12,
+      "sale_lines": 21,
+      "net_revenue_pkr": 389521.0,
+      "share_pct": 42.98,
+      "sessions": 29,
+      "conversion_pct": 41.38
+    },
+    {
+      "month": "2026-12",
+      "channel": "WhatsApp",
+      "orders": 5,
+      "sale_lines": 7,
+      "net_revenue_pkr": 75091.0,
+      "share_pct": 8.29,
+      "sessions": 28,
+      "conversion_pct": 17.86
+    }
+  ],
+  "story": {
+    "situation": "Sutlej Store opened 2026 slowly: January took PKR 430,991 \u2014 the year's weakest month \u2014 and February only PKR 461,995. By May the shop was finding its feet at PKR 707,366 a month, 39 orders, and the first half closed at PKR 3,318,921 across 170 orders.",
+    "complication": "Then June fell -32.3% in one month \u2014 PKR 707,366 down to PKR 478,741 \u2014 and July stayed down at PKR 476,107 with only 13 orders, the fewest of any month. Two causes show in the data, not in hindsight: June's Online traffic was the year's highest (444 sessions) but conversion halved to 1.8% (from 4.1% in May) \u2014 customers tried to order and the courier disruption stopped them \u2014 and July's Electronics shelves were empty after the supplier delay, so the shop's biggest category could not sell.",
+    "turning_point": "August is the turn: Online came back on a second courier and conversion recovered to 4.0%, the Home & Kitchen push started, and revenue jumped +45.4% in a month to PKR 692,371. From August on, Online never gave the lead back.",
+    "resolution": "The second half closed at PKR 4,510,857 \u2014 PKR 1,191,936 more than the first half (+35.9%) \u2014 and December was the year's biggest month at PKR 906,305 with 35 orders. The recovery was driven by Online: PKR 736,707 in H1 to PKR 2,109,489 in H2 (+186.3%), its share of revenue rising from 22.2% to 46.8%, with Electronics adding PKR 554,837 on top. The year ends at PKR 7,829,778 across 387 orders at 23.0% gross margin.",
+    "counter_intuitive": "The finding that changes the plan: Electronics is 58.4% of the year's revenue (PKR 4,575,971) but keeps only 18.1% of each rupee \u2014 the lowest margin of any category \u2014 while Clothing, just 7.7% of revenue, keeps 38.0%. And the busiest month is not the most profitable per rupee: December ran at 22.2% margin, below January's 24.1% \u2014 the winter sale filled the shop with the lowest-margin stock."
+  },
+  "decisions": [
+    {
+      "decision": "Put the next rupee of stock and ads behind Online and Home & Kitchen, not the shop floor.",
+      "why": "Online grew +186.3% from H1 to H2 (PKR 736,707 to PKR 2,109,489), and the categories that travelled with it grew too \u2014 Electronics added PKR 554,837 and Home & Kitchen added PKR 534,492 (+96.4%); Store's share fell from 63.4% to 39.7% over the same period.",
+      "action": "Keep the second courier, hold Online conversion above 4% (it reached 5.0% in December), and repeat the Home & Kitchen push every quarter."
+    },
+    {
+      "decision": "Never let one courier or one supplier be a single point of failure again.",
+      "why": "June cost PKR 228,625 of revenue in a single month (-32.3%) while Online sessions peaked at 444, and July had the year's fewest orders (13) because Electronics was out of stock.",
+      "action": "A backup courier on standby before the monsoon, and a 4-week Electronics buffer ordered in May \u2014 the two months together cost roughly PKR 459,884 against a normal May."
+    },
+    {
+      "decision": "Sell more of what keeps the rupee \u2014 rebalance the mix toward Clothing and Home & Kitchen.",
+      "why": "Electronics is 58.4% of revenue at 18.1% margin, while Clothing keeps 38.0% on PKR 604,027 of revenue; every PKR 100,000 shifted from Electronics to Clothing earns about PKR 19,890 more profit.",
+      "action": "Give Clothing and Home & Kitchen the front of the shop and the Online homepage in the next sale \u2014 and judge the next sale on margin, not just revenue."
+    }
+  ],
+  "attention": [
+    "June 2026: revenue -32.3% MoM \u2014 Online conversion 1.8% on 444 sessions (courier disruption).",
+    "July 2026: only 13 orders, the year's fewest \u2014 Electronics stockout after the supplier delay.",
+    "December: biggest month (PKR 906,305) but margin 22.2%, below January's 24.1% \u2014 the winter sale was Electronics-heavy.",
+    "December missed its revenue target by PKR 95 (PKR 906,305 vs PKR 906,400) \u2014 effectively exactly on plan.",
+    "December returns ran at 21.3% \u2014 6 lines, but PKR 231,365 of the PKR 244,941 was big-ticket Electronics coming back, not a broad quality problem.",
+    "Lowest-margin month: July 2026 at 20.5% margin.",
+    "Returns ran at 5.4% of gross sales for the year (PKR 446,911 of PKR 8,276,689).",
+    "Repeat rate reached 61% in December, up from 0% in January."
+  ],
+  "narrative": [
+    "Sutlej Store opened 2026 slowly: January took PKR 430,991 \u2014 the year's weakest month \u2014 and February only PKR 461,995. By May the shop was finding its feet at PKR 707,366 a month, 39 orders, and the first half closed at PKR 3,318,921 across 170 orders.",
+    "Then June fell -32.3% in one month \u2014 PKR 707,366 down to PKR 478,741 \u2014 and July stayed down at PKR 476,107 with only 13 orders, the fewest of any month. Two causes show in the data, not in hindsight: June's Online traffic was the year's highest (444 sessions) but conversion halved to 1.8% (from 4.1% in May) \u2014 customers tried to order and the courier disruption stopped them \u2014 and July's Electronics shelves were empty after the supplier delay, so the shop's biggest category could not sell.",
+    "August is the turn: Online came back on a second courier and conversion recovered to 4.0%, the Home & Kitchen push started, and revenue jumped +45.4% in a month to PKR 692,371. From August on, Online never gave the lead back.",
+    "The second half closed at PKR 4,510,857 \u2014 PKR 1,191,936 more than the first half (+35.9%) \u2014 and December was the year's biggest month at PKR 906,305 with 35 orders. The recovery was driven by Online: PKR 736,707 in H1 to PKR 2,109,489 in H2 (+186.3%), its share of revenue rising from 22.2% to 46.8%, with Electronics adding PKR 554,837 on top. The year ends at PKR 7,829,778 across 387 orders at 23.0% gross margin.",
+    "The finding that changes the plan: Electronics is 58.4% of the year's revenue (PKR 4,575,971) but keeps only 18.1% of each rupee \u2014 the lowest margin of any category \u2014 while Clothing, just 7.7% of revenue, keeps 38.0%. And the busiest month is not the most profitable per rupee: December ran at 22.2% margin, below January's 24.1% \u2014 the winter sale filled the shop with the lowest-margin stock."
+  ]
+}
