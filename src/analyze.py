@@ -56,6 +56,13 @@ def main():
     cats = [dict(r) for r in conn.execute(
         open(ROOT / "sql" / "04_category_mix.sql").read()
         .split("-- annual mix")[1])]
+    for c in cats:
+        # Exact margin from the unrounded profit/revenue: the 2dp
+        # margin_pct says 37.95 for Clothing, but the exact value is
+        # 37.9469% — narrative text at 1dp must say 37.9%, matching the
+        # workbook's live formulas, not the 2dp rounding.
+        c["margin_pct_exact"] = (100.0 * c["gross_profit_pkr"]
+                                 / c["net_revenue_pkr"])
     chan = [dict(r) for r in conn.execute(
         "SELECT * FROM channel_monthly ORDER BY month, net_revenue_pkr DESC")]
     # top-5 products, first half vs second half
@@ -192,7 +199,7 @@ def main():
             f"{july['orders']} orders, the fewest of any month. Two "
             f"causes show in the data, not in hindsight: June's Online "
             f"traffic was the year's highest ({online_jun['sessions']} "
-            f"sessions) but conversion halved to "
+            f"sessions) but conversion fell to "
             f"{online_jun['conversion_pct']:.1f}% (from "
             f"{online_may['conversion_pct']:.1f}% in May) — customers "
             f"tried to order and the courier disruption stopped them — "
@@ -226,10 +233,10 @@ def main():
             f"The finding that changes the plan: {top_cat['category']} "
             f"is {top_cat['share_pct']:.1f}% of the year's revenue "
             f"({money(top_cat['net_revenue_pkr'])}) but keeps only "
-            f"{top_cat['margin_pct']:.1f}% of each rupee — the lowest "
+            f"{top_cat['margin_pct_exact']:.1f}% of each rupee — the lowest "
             f"margin of any category — while {top_margin_cat['category']}, "
             f"just {top_margin_cat['share_pct']:.1f}% of revenue, keeps "
-            f"{top_margin_cat['margin_pct']:.1f}%. And the busiest month "
+            f"{top_margin_cat['margin_pct_exact']:.1f}%. And the busiest month "
             f"is not the most profitable per rupee: December ran at "
             f"{best['gross_margin_pct']:.1f}% margin, below January's "
             f"{worst['gross_margin_pct']:.1f}% — the winter sale filled "
@@ -274,13 +281,13 @@ def main():
             "decision": "Sell more of what keeps the rupee — rebalance "
                         "the mix toward Clothing and Home & Kitchen.",
             "why": (f"{top_cat['category']} is {top_cat['share_pct']:.1f}% "
-                    f"of revenue at {top_cat['margin_pct']:.1f}% margin, "
+                    f"of revenue at {top_cat['margin_pct_exact']:.1f}% margin, "
                     f"while {top_margin_cat['category']} keeps "
-                    f"{top_margin_cat['margin_pct']:.1f}% on "
+                    f"{top_margin_cat['margin_pct_exact']:.1f}% on "
                     f"{money(top_margin_cat['net_revenue_pkr'])} of "
                     f"revenue; every PKR 100,000 shifted from Electronics "
                     f"to Clothing earns about PKR "
-                    f"{round(100_000 * (top_margin_cat['margin_pct'] - top_cat['margin_pct']) / 100):,} "
+                    f"{round(100_000 * (top_margin_cat['margin_pct_exact'] - top_cat['margin_pct_exact']) / 100):,} "
                     f"more profit."),
             "action": "Give Clothing and Home & Kitchen the front of the "
                       "shop and the Online homepage in the next sale — "
@@ -386,7 +393,8 @@ def main():
             "top_margin_share_pct": top_margin_cat["share_pct"],
             "top_margin_pkr": top_margin_cat["net_revenue_pkr"],
         },
-        "category_mix_annual": cats,
+        "category_mix_annual": [{k: v for k, v in c.items()
+                                if k != "margin_pct_exact"} for c in cats],
         "top5_products": top5,
         "monthly": [
             {**{k: kk[k] for k in
@@ -422,8 +430,8 @@ def main():
           f"H2 {money(chan_h('H2', driver)['net_revenue_pkr'])})")
     print(f"counter-intuitive: {top_cat['category']} "
           f"{top_cat['share_pct']:.1f}% of revenue at "
-          f"{top_cat['margin_pct']:.1f}% margin; "
-          f"{top_margin_cat['category']} {top_margin_cat['margin_pct']:.1f}% margin")
+          f"{top_cat['margin_pct_exact']:.1f}% margin; "
+          f"{top_margin_cat['category']} {top_margin_cat['margin_pct_exact']:.1f}% margin")
     print(f"wrote {OUT.name}")
 
 

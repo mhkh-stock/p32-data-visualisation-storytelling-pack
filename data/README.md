@@ -30,7 +30,7 @@ and the margins all come out of the lines, not out of a spreadsheet
 typed afterwards.
 
 - **Net revenue = gross sales − returns.** Returned lines earn
-  nothing: 30 lines came back in 2026, PKR 446,911 of PKR 8,276,689
+  nothing: 25 lines came back in 2026, PKR 446,911 of PKR 8,276,689
   gross (5.4%). December alone returned PKR 244,941 (21.3% of the
   month's gross) — 6 lines, 4 of them big-ticket Electronics worth
   PKR 231,365.
@@ -47,7 +47,7 @@ typed afterwards.
   disruption) and July at × 0.70 (Electronics stockout). June fell
   32.3% on May; July had the year's fewest orders (13). June's
   Online traffic was the year's highest (444 sessions) but
-  conversion halved to 1.8% — the orders were there, the deliveries
+  conversion fell from 4.1% to 1.8% — the orders were there, the deliveries
   were not.
 - **The recovery:** from August, Online's share of revenue climbs
   from 22.2% (H1) to 46.8% (H2) and Home & Kitchen revenue nearly
@@ -55,7 +55,7 @@ typed afterwards.
   PKR 1,191,936 ahead of the first (+35.9%).
 - **The counter-intuitive finding:** Electronics is 58.4% of
   revenue at 18.1% margin — the lowest margin of any category —
-  while Clothing, 7.7% of revenue, keeps 38.0%. December, the
+  while Clothing, 7.7% of revenue, keeps 37.9%. December, the
   busiest month (PKR 906,305), ran at 22.2% margin, below January's
   24.1% — the winter sale filled the shop with the lowest-margin
   stock. December also missed its revenue target by PKR 95

@@ -168,7 +168,7 @@ too, they are the whole point of the pack:
 | Online revenue H1 → H2 | PKR 736,707 → PKR 2,109,489 (+186.3%) |
 | Online share H1 → H2 | 22.2% → 46.8% |
 | Electronics share / margin | 58.4% of revenue at 18.1% margin |
-| Clothing share / margin | 7.7% of revenue at 38.0% margin |
+| Clothing share / margin | 7.7% of revenue at 37.9% margin |
 | December vs target | PKR 906,305 vs PKR 906,400 — missed by PKR 95 |
 
 If any of these differ, the model is wrong — check the `returned`

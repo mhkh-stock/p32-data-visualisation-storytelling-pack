@@ -101,7 +101,11 @@ def main():
     # ---- 2. category revenue vs margin (the counter-intuitive finding) ----
     cat_names = [c["category"] for c in cats]
     cat_rev = [c["net_revenue_pkr"] for c in cats]
-    cat_margin = [c["margin_pct"] for c in cats]
+    # Exact margins from the unrounded profit/revenue: the 2dp margin_pct
+    # rounds Clothing to 37.95, but the exact value is 37.9469% — marker
+    # labels at 1dp must read 37.9%, matching the workbook, not 38.0%.
+    cat_margin = [100.0 * c["gross_profit_pkr"] / c["net_revenue_pkr"]
+                  for c in cats]
     fig, ax1 = plt.subplots(figsize=(10, 4.4))
     y = range(len(cat_names))
     ax1.barh(list(y), cat_rev, color=NAVY, height=0.55, label="Net revenue")
@@ -129,7 +133,7 @@ def main():
                  color=RED, fontweight="bold")
     ax1.text(0.98, 0.20,
              "Electronics: 58.4% of revenue at 18.1% margin —\n"
-             "Clothing: 7.7% of revenue at 38.0% margin",
+             "Clothing: 7.7% of revenue at 37.9% margin",
              transform=ax1.transAxes, ha="right", va="center",
              fontsize=9, color=RED, fontweight="bold",
              bbox=dict(boxstyle="round,pad=0.4", fc="#F4CCCC", ec="none"))

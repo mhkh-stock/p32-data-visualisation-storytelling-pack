@@ -31,7 +31,7 @@ fall (June, −32.3%), the recovery driver is the channel with the
 largest H2−H1 growth (Online, +186.3%), and the finding is the
 top-revenue category's margin against the top-margin category's
 share (Electronics 58.4% of revenue at 18.1% margin vs Clothing at
-38.0%). The pack never invents a sale, a session or a customer — a
+37.9%). The pack never invents a sale, a session or a customer — a
 missing month is shown as missing, not filled — and the December
 figures are reported honestly even when they are awkward (the
 biggest month missed its target by PKR 95, and returns ran at
@@ -71,7 +71,7 @@ June dip −32.3% MoM with Online conversion at 1.8% on 444 sessions,
 July with only 13 orders (the year's fewest), H2 PKR 4,510,857 vs
 H1 PKR 3,318,921 (+35.9%), Online PKR 736,707 → PKR 2,109,489
 (+186.3%, share 22.2% → 46.8%), Electronics 58.4% of revenue at
-18.1% margin against Clothing at 38.0%, revenue RAG 5 green / 5
+18.1% margin against Clothing at 37.9%, revenue RAG 5 green / 5
 amber / 2 red over the year, repeat rate climbed from 0% to 61%,
 a verified 3-page narrative PDF, a workbook whose formulas were
 recalculated in LibreOffice with zero error values (including the

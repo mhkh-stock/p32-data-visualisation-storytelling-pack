@@ -331,7 +331,7 @@ def main():
     check("category: 5 categories in the annual mix", len(db_cats) == 5)
     check("category: Electronics margin is the lowest (18.1%)",
           db_cats[0]["margin_pct"] == min(c["margin_pct"] for c in db_cats))
-    check("category: Clothing margin is the highest (38.0%)",
+    check("category: Clothing margin is the highest (37.9%)",
           max(db_cats, key=lambda c: c["margin_pct"])["category"] == "Clothing")
 
     # ---- channel recompute, from the CSVs ----
@@ -626,7 +626,7 @@ def main():
     r = subprocess.run(["pdftotext", str(PDF), "-"], capture_output=True, text=True)
     text = r.stdout
     for needle in ("7,829,778", "906,305", "478,741", "2,109,489",
-                   "58.4%", "18.1%", "38.0%", "Situation", "Complication",
+                   "58.4%", "18.1%", "37.9%", "Situation", "Complication",
                    "Turning point", "Resolution", "Three decisions"):
         check(f"pdf text: contains {needle!r}", needle in text)
 
@@ -731,6 +731,58 @@ def main():
         check(f"PACKAGE-NOTE: contains {needle!r}", needle in note)
     check("PACKAGE-NOTE: tier-led ($65/$140) — Standard and Premium lead",
           "Standard" in note and "Premium" in note)
+
+    # ================= 16. Review-week regression locks (Dec 2026) ====
+    # matplotlib 3.6.3 has no Python 3.12 wheel — a fresh clone could not
+    # install the requirements at all. The pin must stay 3.8.4.
+    reqs = (ROOT / "requirements.txt").read_text()
+    check("regression: requirements pin matplotlib==3.8.4",
+          "matplotlib==3.8.4" in reqs)
+    check("regression: requirements no longer pins matplotlib==3.6.3",
+          "matplotlib==3.6.3" not in reqs)
+    check("regression: README pin row says matplotlib==3.8.4",
+          "matplotlib==3.8.4" in readme)
+    # Exact category margins from the raw lines: Clothing 37.9469% and
+    # Beauty & Care 31.9474% — at 1dp that is 37.9% / 31.9%, NOT the
+    # 38.0% / 32.0% the 2dp SQL values round to. The workbook's live
+    # formulas display 37.9% / 31.9%; the README must agree with them.
+    check("regression: README Clothing margin is 37.9% (exact 1dp)",
+          "37.9%" in readme and "38.0%" not in readme)
+    check("regression: README Beauty & Care margin is 31.9% (exact 1dp)",
+          "31.9%" in readme and "32.0%" not in readme)
+    check("regression: PACKAGE-NOTE Clothing margin is 37.9%",
+          "37.9%" in note and "38.0%" not in note)
+    check("regression: summary narrative says Clothing keeps 37.9%",
+          "37.9%" in " ".join(s["narrative"])
+          and "38.0%" not in " ".join(s["narrative"]))
+    check("regression: decision 3 shift value is PKR 19,891 (exact)",
+          "19,891" in s["decisions"][2]["why"])
+    check("regression: workbook recalc Clothing margin displays 37.9%",
+          round(100 * cm2["Q14"].value, 1) == 37.9)
+    check("regression: DAX doc Clothing margin is 37.9%",
+          "37.9%" in dax and "38.0%" not in dax)
+    # Returned lines: 25, not 30 (the old data/README figure).
+    dreadme = (ROOT / "data" / "README.md").read_text()
+    check("regression: data/README says 25 lines came back",
+          "25 lines came back" in dreadme
+          and "30 lines came back" not in dreadme)
+    check("regression: returned lines = 25 (CSV, manifest, summary agree)",
+          sum(1 for r in sales if r["returned"] == "1") == 25
+          and manifest["totals"]["returned_lines"] == 25
+          and s["annual"]["returned_lines"] == 25)
+    # June Online conversion fell from 4.09% (May) to 1.80% — to 44% of
+    # May's level, so "halved" understates the fall. No "halved" anywhere.
+    may_conv = next(c["conversion_rate_pct"] for c in chan_csv
+                    if c["month"] == "2026-05" and c["channel"] == "Online")
+    jun_conv = next(c["conversion_rate_pct"] for c in chan_csv
+                    if c["month"] == "2026-06" and c["channel"] == "Online")
+    check("regression: May Online conversion 4.09% / June 1.80%",
+          close(float(may_conv), 4.09) and close(float(jun_conv), 1.80))
+    check("regression: June is 44% of May's conversion, not a half",
+          close(float(jun_conv) / float(may_conv), 0.44, 0.01))
+    check("regression: no 'halved' conversion claim in README/data/README/model",
+          "halved" not in readme and "halved" not in dreadme
+          and "halved" not in model)
 
     conn.close()
     print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed")

@@ -79,8 +79,8 @@ sessions) is a measure, never a typed number.
   denominator the fact table does not have (sessions, not orders),
   so `monthly_channels` holds sessions and the conversion measure
   joins it by month + channel. That is also what makes the June
-  story visible: sessions peaked at 444 while conversion halved
-  to 1.8%.
+  story visible: sessions peaked at 444 while conversion fell from
+  4.1% to 1.8%.
 - **The story is a H1/H2 comparison, not a single chart.** The
   recovery driver (Online +186.3% H1→H2) and the counter-intuitive
   finding (Electronics 58.4% of revenue at 18.1% margin) are both

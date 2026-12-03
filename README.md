@@ -36,12 +36,12 @@ that justify it.
 ## The story in one paragraph
 
 Sutlej Store started 2026 slowly (January PKR 430,991), fell
-32.3% in June when the courier disruption halved Online conversion
-to 1.8% on 444 sessions, and came back through Online — 22.2% of
+32.3% in June when the courier disruption cut Online conversion
+from 4.1% to 1.8% on 444 sessions, and came back through Online — 22.2% of
 revenue in H1 to 46.8% in H2 — to finish at PKR 7,829,778 with
 December the biggest month at PKR 906,305. The twist: Electronics
 is 58.4% of revenue at 18.1% margin, the lowest of any category,
-while Clothing keeps 38.0% — and the busiest month is not the most
+while Clothing keeps 37.9% — and the busiest month is not the most
 profitable per rupee (December 22.2% margin, below January's 24.1%).
 
 ## The method (plainly stated)
@@ -112,7 +112,7 @@ the story rules are the set this sample was built to show.
 | `src/build_workbook.py` | Builds the workbook: 5 sheets, live formulas incl. _xlfn. MAXIFS/MINIFS/AGGREGATE |
 | `src/build_report.py` | Builds the 3-page narrative PDF |
 | `src/checks.py` | Verification suite — 150+ automated checks, all passing (incl. LibreOffice recalc) |
-| `requirements.txt` | Pinned: `openpyxl==3.1.2`, `reportlab==5.0.1`, `matplotlib==3.6.3` (Python 3.12) |
+| `requirements.txt` | Pinned: `openpyxl==3.1.2`, `reportlab==5.0.1`, `matplotlib==3.8.4` (Python 3.12) |
 
 ## How it fits together
 
@@ -174,8 +174,8 @@ data/raw/monthly_channels.csv (36) ──▶ stg_monthly_channels ──▶ mont
 | Electronics | 4,575,971 | 58.4% | 18.1% |
 | Home & Kitchen | 1,643,792 | 21.0% | 29.9% |
 | Groceries | 679,860 | 8.7% | 22.1% |
-| Clothing | 604,027 | 7.7% | 38.0% |
-| Beauty & Care | 326,128 | 4.2% | 32.0% |
+| Clothing | 604,027 | 7.7% | 37.9% |
+| Beauty & Care | 326,128 | 4.2% | 31.9% |
 
 Electronics carries the shop — 58.4% of revenue at 18.1% margin —
 which is why the blended margin caps at ~23% and why the old 26%
@@ -210,9 +210,9 @@ story is a shift, not a collapse.
    stock.
 3. **Sell more of what keeps the rupee — rebalance the mix toward
    Clothing and Home & Kitchen.** Electronics is 58.4% of revenue
-   at 18.1% margin, while Clothing keeps 38.0% on PKR 604,027 of
+   at 18.1% margin, while Clothing keeps 37.9% on PKR 604,027 of
    revenue; every PKR 100,000 shifted from Electronics to Clothing
-   earns about PKR 19,890 more profit.
+   earns about PKR 19,891 more profit.
 
 ## What needs watching
 

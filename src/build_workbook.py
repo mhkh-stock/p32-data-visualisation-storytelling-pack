@@ -401,7 +401,8 @@ def main():
         f"Sutlej Store started 2026 slowly (January "
         f"{money(summary['worst_month']['net_revenue_pkr'])}), fell "
         f"{summary['dip']['revenue_mom_pct']:.1f}% in June when the courier "
-        f"disruption halved Online conversion to "
+        f"disruption cut Online conversion from "
+        f"{summary['dip']['online_conversion_may_pct']:.1f}% to "
         f"{summary['dip']['online_conversion_pct']:.1f}% on "
         f"{summary['dip']['online_sessions']} sessions, and came back "
         f"through Online — {summary['recovery_driver']['h1_share_pct']:.1f}% "
@@ -529,7 +530,7 @@ def main():
          "+186.3% (PKR 736,707 → PKR 2,109,489)."),
         ("Story — counter-intuitive finding", "sql/04_category_mix.sql",
          "Top-revenue category (Electronics, 58.4% of revenue) has the "
-         "lowest margin (18.1%); top-margin category is Clothing (38.0%)."),
+         "lowest margin (18.1%); top-margin category is Clothing (37.9%)."),
         ("Dashboard — best / worst month", "Dashboard B10 / B11",
          "MAXIFS / MINIFS over the Monthly Story revenue column, "
          "written with the _xlfn. prefix so LibreOffice recalculates them."),
