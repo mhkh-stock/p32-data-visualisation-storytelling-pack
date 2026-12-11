@@ -78,19 +78,19 @@ def main():
     kpi_rows = [
         ("Annual net revenue", money(ann["net_revenue_pkr"]),
          f"{ann['orders']:,} orders", f"{ann['gross_margin_pct']:.1f}% margin"),
-        ("Best month — December", money(s["best_month"]["net_revenue_pkr"]),
+        (f"Best month — {s['best_month']['name']}", money(s["best_month"]["net_revenue_pkr"]),
          f"{s['best_month']['orders']} orders",
          f"{s['best_month']['gross_margin_pct']:.1f}% margin"),
-        ("Weakest month — January", money(s["worst_month"]["net_revenue_pkr"]),
+        (f"Weakest month — {s['worst_month']['name']}", money(s["worst_month"]["net_revenue_pkr"]),
          f"{s['worst_month']['orders']} orders",
          f"{s['worst_month']['gross_margin_pct']:.1f}% margin"),
-        ("The dip — June", money(dip["net_revenue_pkr"]),
+        (f"The dip — {dip['name']}", money(dip["net_revenue_pkr"]),
          f"{dip['revenue_mom_pct']:+.1f}% MoM",
-         f"Online conversion {dip['online_conversion_pct']:.1f}%"),
-        ("Recovery driver — Online", money(drv["h2_revenue_pkr"]),
+         f"{dip['channel']} conversion {dip['channel_conversion_pct']:.1f}%"),
+        (f"Recovery driver — {drv['channel']}", money(drv["h2_revenue_pkr"]),
          f"H1 {money(drv['h1_revenue_pkr'])} → H2",
          f"{drv['growth_pct']:+.1f}% H1→H2"),
-        ("Biggest category — Electronics",
+        (f"Biggest category — {ci['top_revenue_category']}",
          money(ci["top_revenue_pkr"]),
          f"{ci['top_revenue_share_pct']:.1f}% of revenue",
          f"{ci['top_revenue_margin_pct']:.1f}% margin — lowest"),
@@ -131,9 +131,11 @@ def main():
                   f"{money(ann['net_revenue_pkr'])} across "
                   f"{ann['orders']:,} orders at "
                   f"{ann['gross_margin_pct']:.1f}% gross margin — but the "
-                  f"year was not a straight line. It started slow, fell "
-                  f"{dip['revenue_mom_pct']:.1f}% in June, and came back "
-                  f"through Online to finish with December, the biggest "
+                  f"year was not a straight line. It fell "
+                  f"{abs(dip['revenue_mom_pct']):.1f}% in "
+                  f"{dip['name'].split()[0]}, and came back through "
+                  f"{drv['channel']} to finish with "
+                  f"{s['best_month']['name'].split()[0]}, the biggest "
                   f"month, at {money(s['best_month']['net_revenue_pkr'])}.",
                   styles["body"]),
         kpi_table,
@@ -142,13 +144,13 @@ def main():
     ]
     story_flow += section("1 · Situation — a slow start",
                           story["situation"])
-    story_flow += section("2 · Complication — the June dip and the July stockout",
+    story_flow += section(f"2 · Complication — the {dip['name'].split()[0]} dip",
                           story["complication"])
     story_flow += [
         Image(str(ROOT / "outputs" / "channel_share_conversion.png"),
               width=490, height=215),
     ]
-    story_flow += section("3 · Turning point — August",
+    story_flow += section(f"3 · Turning point — {s['turning_point']['name'].split()[0]}",
                           story["turning_point"])
     story_flow += section("4 · Resolution — the second half",
                           story["resolution"])
@@ -172,7 +174,7 @@ def main():
         story_flow.append(Paragraph("•  " + item, styles["body"]))
     story_flow.append(Spacer(1, 4 * mm))
     story_flow.append(Paragraph(
-        "SAMPLE — Sutlej Store is fictional; the 655 sale lines, the "
+        f"SAMPLE — Sutlej Store is fictional; the {ann['sale_lines']} sale lines, the "
         "targets, the 2025 history and the channel sessions are generated "
         "with seed 32. What is real is the method: every number above is "
         "recomputed from the loaded lines (monthly_kpi in the SQLite "

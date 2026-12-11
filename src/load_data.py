@@ -38,6 +38,19 @@ def load_staging(conn, table, csv_path):
 
 
 def main():
+    inputs = [ROOT / "data" / "schema.sql",
+              ROOT / "data" / "raw" / "daily_sales.csv",
+              ROOT / "data" / "raw" / "monthly_targets.csv",
+              ROOT / "data" / "raw" / "monthly_prior_year.csv",
+              ROOT / "data" / "raw" / "monthly_channels.csv",
+              ROOT / "sql" / "01_monthly_kpi.sql",
+              ROOT / "sql" / "04_category_mix.sql",
+              ROOT / "sql" / "05_channel_story.sql"]
+    missing = [str(p.relative_to(ROOT)) for p in inputs if not p.exists()]
+    if missing:
+        print("FAIL: missing input file(s): " + ", ".join(missing),
+              file=sys.stderr)
+        return 1
     DB.parent.mkdir(parents=True, exist_ok=True)
     if DB.exists():
         DB.unlink()
@@ -65,6 +78,10 @@ def main():
                        WHEN 'Home & Kitchen' THEN 0.30
                        WHEN 'Clothing' THEN 0.38
                        WHEN 'Beauty & Care' THEN 0.32
+                       ELSE 1.0 - SUM(CAST(qty AS REAL)
+                                      * CAST(unit_cost_pkr AS REAL))
+                            / NULLIF(SUM(CAST(qty AS REAL)
+                                         * CAST(unit_price_pkr AS REAL)), 0)
                    END
             FROM stg_daily_sales GROUP BY product, category""")
         conn.execute("""
@@ -87,7 +104,8 @@ def main():
                    CAST(s.returned AS INTEGER)
             FROM stg_daily_sales s
             JOIN dim_customer c ON c.customer_id = s.customer_id
-            JOIN dim_product p ON p.product_name = s.product""")
+            JOIN dim_product p ON p.product_name = s.product
+            AND p.category = s.category""")
         conn.execute("""
             INSERT INTO monthly_targets
             SELECT month, CAST(revenue_target_pkr AS REAL),

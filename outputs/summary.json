@@ -1,7 +1,7 @@
 {
   "project": "P32 \u2014 Data Visualisation Storytelling Pack",
   "client_sample": "Sutlej Store \u2014 fictional general store, Multan (SAMPLE data)",
-  "period": "January\u2013December 2026",
+  "period": "January 2026\u2013December 2026",
   "generated_from": "data/processed/sutlej.db (seed 32, deterministic)",
   "annual": {
     "net_revenue_pkr": 7829778.0,
@@ -41,14 +41,21 @@
     "revenue_mom_pct": -32.32,
     "net_revenue_pkr": 478741.0,
     "prev_month_revenue_pkr": 707366.0,
-    "online_sessions": 444,
-    "online_conversion_pct": 1.8,
-    "online_conversion_may_pct": 4.09
+    "channel": "Online",
+    "channel_sessions": 444,
+    "channel_conversion_pct": 1.8,
+    "channel_conversion_prev_pct": 4.09,
+    "channel_orders": 8
   },
-  "july": {
+  "after_dip": {
     "month": "2026-07",
+    "name": "July 2026",
     "orders": 13,
     "net_revenue_pkr": 476107.0
+  },
+  "turning_point": {
+    "month": "2026-08",
+    "name": "August 2026"
   },
   "recovery_driver": {
     "channel": "Online",
@@ -60,8 +67,9 @@
     "h2_share_pct": 46.76,
     "category": "Electronics",
     "category_growth_pkr": 554837.0,
-    "home_kitchen_growth_pkr": 534492.0,
-    "home_kitchen_growth_pct": 96.4
+    "growth_category": "Home & Kitchen",
+    "growth_category_growth_pkr": 534492.0,
+    "growth_category_growth_pct": 96.4
   },
   "halves": {
     "H1": {
@@ -890,22 +898,22 @@
     }
   ],
   "story": {
-    "situation": "Sutlej Store opened 2026 slowly: January took PKR 430,991 \u2014 the year's weakest month \u2014 and February only PKR 461,995. By May the shop was finding its feet at PKR 707,366 a month, 39 orders, and the first half closed at PKR 3,318,921 across 170 orders.",
-    "complication": "Then June fell -32.3% in one month \u2014 PKR 707,366 down to PKR 478,741 \u2014 and July stayed down at PKR 476,107 with only 13 orders, the fewest of any month. Two causes show in the data, not in hindsight: June's Online traffic was the year's highest (444 sessions) but conversion fell to 1.8% (from 4.1% in May) \u2014 customers tried to order and the courier disruption stopped them \u2014 and July's Electronics shelves were empty after the supplier delay, so the shop's biggest category could not sell.",
-    "turning_point": "August is the turn: Online came back on a second courier and conversion recovered to 4.0%, the Home & Kitchen push started, and revenue jumped +45.4% in a month to PKR 692,371. From August on, Online never gave the lead back.",
+    "situation": "Sutlej Store opened 2026 at PKR 430,991 in January \u2014 the year's weakest month, and by May the shop was doing PKR 707,366 a month, 39 orders, and the first half closed at PKR 3,318,921 across 170 orders.",
+    "complication": "Then June fell 32.3% in one month \u2014 PKR 707,366 down to PKR 478,741 \u2014 and July stayed down at PKR 476,107 with 13 orders \u2014 the fewest of any month. The fall shows in Online: conversion 1.8% on 444 sessions, from 4.1% in May, and Online revenue fell to PKR 116,341 \u2014 24.3% of the month, against 18.4%.",
+    "turning_point": "August is the turn: Online conversion was 4.0%, the Home & Kitchen push started, and revenue moved +45.4% in a month to PKR 692,371. From August on, Online held its second-half share \u2014 46.8% of H2 revenue against 22.2% in H1.",
     "resolution": "The second half closed at PKR 4,510,857 \u2014 PKR 1,191,936 more than the first half (+35.9%) \u2014 and December was the year's biggest month at PKR 906,305 with 35 orders. The recovery was driven by Online: PKR 736,707 in H1 to PKR 2,109,489 in H2 (+186.3%), its share of revenue rising from 22.2% to 46.8%, with Electronics adding PKR 554,837 on top. The year ends at PKR 7,829,778 across 387 orders at 23.0% gross margin.",
-    "counter_intuitive": "The finding that changes the plan: Electronics is 58.4% of the year's revenue (PKR 4,575,971) but keeps only 18.1% of each rupee \u2014 the lowest margin of any category \u2014 while Clothing, just 7.7% of revenue, keeps 37.9%. And the busiest month is not the most profitable per rupee: December ran at 22.2% margin, below January's 24.1% \u2014 the winter sale filled the shop with the lowest-margin stock."
+    "counter_intuitive": "The finding that changes the plan: Electronics is 58.4% of the year's revenue (PKR 4,575,971) but keeps only 18.1% of each rupee \u2014 the lowest margin of any category \u2014 while Clothing, just 7.7% of revenue, keeps 37.9%. And the busiest month is not the most profitable per rupee: December ran at 22.2% margin, below January's 24.1%."
   },
   "decisions": [
     {
-      "decision": "Put the next rupee of stock and ads behind Online and Home & Kitchen, not the shop floor.",
-      "why": "Online grew +186.3% from H1 to H2 (PKR 736,707 to PKR 2,109,489), and the categories that travelled with it grew too \u2014 Electronics added PKR 554,837 and Home & Kitchen added PKR 534,492 (+96.4%); Store's share fell from 63.4% to 39.7% over the same period.",
-      "action": "Keep the second courier, hold Online conversion above 4% (it reached 5.0% in December), and repeat the Home & Kitchen push every quarter."
+      "decision": "Put the next rupee of stock and ads behind Online and Home & Kitchen.",
+      "why": "Online grew +186.3% from H1 to H2 (PKR 736,707 to PKR 2,109,489), and the categories that travelled with it grew too \u2014 Electronics added PKR 554,837 and Home & Kitchen added PKR 534,492 (+96.4%); Store's share moved from 63.4% to 39.7% over the same period.",
+      "action": "Protect what Online depends on, hold Online conversion at its December level (5.0%), and repeat the Home & Kitchen push every quarter."
     },
     {
-      "decision": "Never let one courier or one supplier be a single point of failure again.",
-      "why": "June cost PKR 228,625 of revenue in a single month (-32.3%) while Online sessions peaked at 444, and July had the year's fewest orders (13) because Electronics was out of stock.",
-      "action": "A backup courier on standby before the monsoon, and a 4-week Electronics buffer ordered in May \u2014 the two months together cost roughly PKR 459,884 against a normal May."
+      "decision": "Never let one channel be a single point of failure again.",
+      "why": "June cost PKR 228,625 of revenue in a single month (-32.3%) while Online conversion fell to 1.8% on 444 sessions, and July followed with 13 orders.",
+      "action": "A backup route for Online on standby, and a buffer of Electronics stock ordered before June \u2014 the two months together cost roughly PKR 459,884 against a normal May."
     },
     {
       "decision": "Sell more of what keeps the rupee \u2014 rebalance the mix toward Clothing and Home & Kitchen.",
@@ -914,20 +922,20 @@
     }
   ],
   "attention": [
-    "June 2026: revenue -32.3% MoM \u2014 Online conversion 1.8% on 444 sessions (courier disruption).",
-    "July 2026: only 13 orders, the year's fewest \u2014 Electronics stockout after the supplier delay.",
-    "December: biggest month (PKR 906,305) but margin 22.2%, below January's 24.1% \u2014 the winter sale was Electronics-heavy.",
-    "December missed its revenue target by PKR 95 (PKR 906,305 vs PKR 906,400) \u2014 effectively exactly on plan.",
-    "December returns ran at 21.3% \u2014 6 lines, but PKR 231,365 of the PKR 244,941 was big-ticket Electronics coming back, not a broad quality problem.",
+    "June 2026: revenue -32.3% MoM \u2014 Online conversion 1.8% on 444 sessions.",
+    "July 2026: 13 orders \u2014 the year's fewest, revenue PKR 476,107.",
+    "December: biggest month (PKR 906,305) at 22.2% margin, against January's 24.1%.",
+    "December missed its revenue target by PKR 95 (PKR 906,305 vs PKR 906,400).",
+    "December returns ran at 21.3% \u2014 6 lines, PKR 231,365 of the PKR 244,941 from Electronics.",
     "Lowest-margin month: July 2026 at 20.5% margin.",
     "Returns ran at 5.4% of gross sales for the year (PKR 446,911 of PKR 8,276,689).",
-    "Repeat rate reached 61% in December, up from 0% in January."
+    "Repeat rate reached 61% in December, from 0% in January."
   ],
   "narrative": [
-    "Sutlej Store opened 2026 slowly: January took PKR 430,991 \u2014 the year's weakest month \u2014 and February only PKR 461,995. By May the shop was finding its feet at PKR 707,366 a month, 39 orders, and the first half closed at PKR 3,318,921 across 170 orders.",
-    "Then June fell -32.3% in one month \u2014 PKR 707,366 down to PKR 478,741 \u2014 and July stayed down at PKR 476,107 with only 13 orders, the fewest of any month. Two causes show in the data, not in hindsight: June's Online traffic was the year's highest (444 sessions) but conversion fell to 1.8% (from 4.1% in May) \u2014 customers tried to order and the courier disruption stopped them \u2014 and July's Electronics shelves were empty after the supplier delay, so the shop's biggest category could not sell.",
-    "August is the turn: Online came back on a second courier and conversion recovered to 4.0%, the Home & Kitchen push started, and revenue jumped +45.4% in a month to PKR 692,371. From August on, Online never gave the lead back.",
+    "Sutlej Store opened 2026 at PKR 430,991 in January \u2014 the year's weakest month, and by May the shop was doing PKR 707,366 a month, 39 orders, and the first half closed at PKR 3,318,921 across 170 orders.",
+    "Then June fell 32.3% in one month \u2014 PKR 707,366 down to PKR 478,741 \u2014 and July stayed down at PKR 476,107 with 13 orders \u2014 the fewest of any month. The fall shows in Online: conversion 1.8% on 444 sessions, from 4.1% in May, and Online revenue fell to PKR 116,341 \u2014 24.3% of the month, against 18.4%.",
+    "August is the turn: Online conversion was 4.0%, the Home & Kitchen push started, and revenue moved +45.4% in a month to PKR 692,371. From August on, Online held its second-half share \u2014 46.8% of H2 revenue against 22.2% in H1.",
     "The second half closed at PKR 4,510,857 \u2014 PKR 1,191,936 more than the first half (+35.9%) \u2014 and December was the year's biggest month at PKR 906,305 with 35 orders. The recovery was driven by Online: PKR 736,707 in H1 to PKR 2,109,489 in H2 (+186.3%), its share of revenue rising from 22.2% to 46.8%, with Electronics adding PKR 554,837 on top. The year ends at PKR 7,829,778 across 387 orders at 23.0% gross margin.",
-    "The finding that changes the plan: Electronics is 58.4% of the year's revenue (PKR 4,575,971) but keeps only 18.1% of each rupee \u2014 the lowest margin of any category \u2014 while Clothing, just 7.7% of revenue, keeps 37.9%. And the busiest month is not the most profitable per rupee: December ran at 22.2% margin, below January's 24.1% \u2014 the winter sale filled the shop with the lowest-margin stock."
+    "The finding that changes the plan: Electronics is 58.4% of the year's revenue (PKR 4,575,971) but keeps only 18.1% of each rupee \u2014 the lowest margin of any category \u2014 while Clothing, just 7.7% of revenue, keeps 37.9%. And the busiest month is not the most profitable per rupee: December ran at 22.2% margin, below January's 24.1%."
   ]
 }

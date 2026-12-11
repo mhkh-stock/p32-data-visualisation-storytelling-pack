@@ -3,9 +3,11 @@
 -- Channels sheet reads it) and prints the queries the narrative is
 -- built from. Conversion % = orders / sessions, computed here from
 -- the loaded lines and the sessions table — never typed.
--- The story these queries must show: Online conversion collapses
--- in June (1.8%) while sessions peak, July has the year's fewest
--- orders, and Online + Home & Kitchen drive the H2 recovery.
+-- The story rules read these tables: the dip is the largest
+-- month-on-month fall and the recovery driver is the channel with
+-- the largest second-half minus first-half revenue growth. A
+-- channel with sale lines but no sessions row is kept (sessions
+-- and conversion show as NULL) — never silently dropped.
 
 DROP TABLE IF EXISTS channel_monthly;
 
@@ -24,7 +26,7 @@ SELECT
     ROUND(100.0 * COUNT(DISTINCT f.order_id) / NULLIF(mc.sessions, 0), 2)
         AS conversion_pct
 FROM fact_sales f
-JOIN monthly_channels mc
+LEFT JOIN monthly_channels mc
     ON mc.month = f.month AND mc.channel = f.channel
 GROUP BY f.month, f.channel
 ORDER BY f.month, net_revenue_pkr DESC;
@@ -38,13 +40,13 @@ ORDER BY month, net_revenue_pkr DESC;
 -- first half vs second half, by channel: the recovery driver
 WITH half_totals AS (
     SELECT
-        CASE WHEN month < '2026-07' THEN 'H1' ELSE 'H2' END AS half,
+        CASE WHEN month < (SELECT month FROM monthly_kpi ORDER BY month LIMIT 1 OFFSET (SELECT COUNT(*) / 2 FROM monthly_kpi)) THEN 'H1' ELSE 'H2' END AS half,
         SUM(net_revenue_pkr) AS half_revenue
     FROM monthly_kpi
     GROUP BY half
 )
 SELECT
-    CASE WHEN c.month < '2026-07' THEN 'H1 (Jan–Jun)'
+    CASE WHEN c.month < (SELECT month FROM monthly_kpi ORDER BY month LIMIT 1 OFFSET (SELECT COUNT(*) / 2 FROM monthly_kpi)) THEN 'H1 (Jan–Jun)'
          ELSE 'H2 (Jul–Dec)' END AS half,
     c.channel,
     SUM(c.orders) AS orders,
@@ -55,12 +57,12 @@ SELECT
         AS conversion_pct
 FROM channel_monthly c
 JOIN half_totals h
-    ON h.half = CASE WHEN c.month < '2026-07' THEN 'H1' ELSE 'H2' END
+    ON h.half = CASE WHEN c.month < (SELECT month FROM monthly_kpi ORDER BY month LIMIT 1 OFFSET (SELECT COUNT(*) / 2 FROM monthly_kpi)) THEN 'H1' ELSE 'H2' END
 GROUP BY half, c.channel
 ORDER BY half, net_revenue_pkr DESC;
 
--- the dip, month by month: June vs May, by channel
+-- channel detail around the dip is read from channel_monthly by
+-- src/analyze.py (dip month = largest month-on-month revenue fall)
 SELECT month, channel, orders, net_revenue_pkr, conversion_pct
 FROM channel_monthly
-WHERE month IN ('2026-05', '2026-06', '2026-07')
 ORDER BY month, net_revenue_pkr DESC;

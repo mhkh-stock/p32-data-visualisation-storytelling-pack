@@ -25,5 +25,6 @@ SELECT
           / NULLIF(p.orders, 0), 2) AS orders_yoy_pct
 FROM monthly_kpi k
 LEFT JOIN monthly_prior_year p
-    ON p.month = '2025-' || substr(k.month, 6, 2)
+    ON p.month = printf('%04d-%s', CAST(substr(k.month, 1, 4) AS INTEGER) - 1,
+                        substr(k.month, 6, 2))
 ORDER BY k.month;

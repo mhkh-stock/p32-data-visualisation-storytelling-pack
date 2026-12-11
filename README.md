@@ -111,7 +111,7 @@ the story rules are the set this sample was built to show.
 | `src/build_charts.py` | The 4 charts (matplotlib renders) |
 | `src/build_workbook.py` | Builds the workbook: 5 sheets, live formulas incl. _xlfn. MAXIFS/MINIFS/AGGREGATE |
 | `src/build_report.py` | Builds the 3-page narrative PDF |
-| `src/checks.py` | Verification suite — 150+ automated checks, all passing (incl. LibreOffice recalc) |
+| `src/checks.py` | Verification suite — 685 automated checks, all passing (incl. LibreOffice recalc) |
 | `requirements.txt` | Pinned: `openpyxl==3.1.2`, `reportlab==5.0.1`, `matplotlib==3.8.4` (Python 3.12) |
 
 ## How it fits together

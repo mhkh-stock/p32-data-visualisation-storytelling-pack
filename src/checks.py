@@ -109,6 +109,15 @@ def main():
     ]
     for f in expected:
         check(f"file exists: {f}", (ROOT / f).exists())
+    missing = [f for f in expected if not (ROOT / f).exists()]
+    if missing:
+        print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed")
+        print(f"{len(FAILURES)} FAILURES:")
+        for f in FAILURES:
+            print(f"  - {f}")
+        print("Cannot continue: missing file(s) above — rebuild first "
+              "(see README Reproduce).")
+        return 1
 
     # ================= 2. Raw CSVs =================
     sales = read_csv("daily_sales.csv")
@@ -783,6 +792,30 @@ def main():
     check("regression: no 'halved' conversion claim in README/data/README/model",
           "halved" not in readme and "halved" not in dreadme
           and "halved" not in model)
+
+    # Round-2 regression: generated outputs follow the data, not the
+    # SAMPLE's names/shape/causes; numpy is not imported undeclared.
+    builders = ""
+    for name in ("analyze.py", "build_report.py"):
+        builders += (ROOT / "src" / name).read_text()
+    check("regression: no sample names/causes hardcoded in analyze/report",
+          all(x not in builders for x in
+              ("Electronics", "Clothing", "Home & Kitchen", "courier",
+               "stockout", "2026-06", "2026-12", "655")))
+    check("regression: dip channel is computed (Online in the sample)",
+          s["dip"]["channel"] == "Online"
+          and s["dip"]["channel_sessions"] == 444)
+    check("regression: growth category is computed (Home & Kitchen)",
+          s["recovery_driver"]["growth_category"] == "Home & Kitchen"
+          and close(s["recovery_driver"]["growth_category_growth_pkr"],
+                    534492.0))
+    check("regression: build_charts does not import undeclared numpy",
+          "numpy" not in (ROOT / "src" / "build_charts.py").read_text())
+    check("regression: load_data guards inputs before deleting the DB",
+          "missing input file" in (ROOT / "src" / "load_data.py").read_text())
+    check("regression: channel SQL keeps channels without sessions rows",
+          "LEFT JOIN monthly_channels" in
+          (ROOT / "sql" / "05_channel_story.sql").read_text())
 
     conn.close()
     print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed")
